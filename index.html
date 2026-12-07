@@ -1571,7 +1571,7 @@ input[type="submit"]:not(.coverStartButton):not(.officialLevelButton):active,
 input[type="reset"]:not(.coverStartButton):not(.officialLevelButton):active,
 a.btn:not(.coverStartButton):not(.officialLevelButton):active,
 .btn:not(.coverStartButton):not(.officialLevelButton):active{filter:brightness(1.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),inset 0 1px 0 rgba(255,255,255,.4),0 2px 6px rgba(15,35,60,.18);}
-button,button[class][class],input[type="button"],input[type="submit"],input[type="reset"],a.btn,.btn:focus-visible{outline:3px solid rgba(37,99,235,.55);outline-offset:2px;}
+button:focus-visible,button[class][class]:focus-visible,input[type="button"]:focus-visible,input[type="submit"]:focus-visible,input[type="reset"]:focus-visible,a.btn:focus-visible,.btn:focus-visible{outline:3px solid rgba(37,99,235,.55);outline-offset:2px;}
 button:not(.coverStartButton):not(.officialLevelButton):not(.hb35-openbtn),
 button[class][class]:not(.coverStartButton):not(.officialLevelButton):not(.hb35-openbtn),
 input[type="button"]:not(.coverStartButton):not(.officialLevelButton):not(.hb35-openbtn),
@@ -4583,4 +4583,19 @@ ov.addEventListener('click',function(e){if(e.target===ov){close();}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ov.hidden){close();}});
 }catch(e){}})();
 </script>
+
+<style id="studiotomo-button-fix-v1">
+/* Button readability fix v4: restore original colored gradients that the unify glass layer overrode (white text became unreadable). Selectors redefined by other design layers are excluded. */
+.bubble{background-image:linear-gradient(135deg,#6cbaff,#266de1)!important;}
+.step.done .bubble{background-image:linear-gradient(135deg,#bee968,#55b84a)!important;}
+#splashStart{background-image:linear-gradient(180deg,#ff8dbb 0%,#ff3d91 23%,#f91d72 100%)!important;}
+#splash #splashStart{background-image:linear-gradient(180deg,#ffa9cd,#fa4f92 44%,#ef287b)!important;}
+.portalSectionIcon{background-image:linear-gradient(145deg,#178ce5,#3168c4)!important;}
+.hb-launch{background-image:linear-gradient(115deg,#eefaff,#fff5e8)!important;}
+.stageGatewayButton{background-image:linear-gradient(180deg,#ff81b4,#ff3685)!important;}
+.gm-primary{background-image:linear-gradient(135deg,#0c79cf,#357be6)!important;}
+.belief-launch{background-image:linear-gradient(130deg,#eefaff,#fff)!important;}
+.ojt311-handbook-entry{background-image:linear-gradient(120deg,#f5fbff,#e9f7ff)!important;}
+#stGuideV1 .stg-start{background-image:none!important;background-color:#e85a4e!important;}
+</style>
 </body></html>
